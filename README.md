@@ -1,15 +1,36 @@
 # 👋 Hi, I'm Bülent Efe Temür
 
-I'm an **Electrical Engineering graduate from Istanbul Technical University (İTÜ)** and a **Junior Energy Trading Specialist** working in Turkish power markets. I bridge the gap between energy market operations, data analytics, and software development.
+I'm an **Electrical Engineer (Istanbul Technical University – İTÜ, 2026)** working at the intersection of **power markets, power systems and data analytics**. Most recently I was a **Junior Energy Trading Specialist at Energy Pool Turkey**, where I handled EPİAŞ day-ahead and intraday operations and built Python/Django tools that replaced manual market workflows.
 
-Passionate about **algorithmic thinking, clean coding practices**, and leveraging Python, Django, and IoT systems to build real-world automation tools. I am currently growing at the intersection of energy markets, analytics, and software development.
+I enjoy turning messy energy data into reliable tools: forecasting models, internal dashboards and automated reporting pipelines.
+
+🔎 **Open to:** junior / graduate roles in energy trading, power market analytics, energy data and electrical (power systems, lighting, building services) engineering.
 
 ---
 
-## ⚡ Current Role & Professional Focus
+## ⚡ Experience Highlights
 
-* **Role:** Junior Energy Trading Specialist at Energy Pool Turkey
-* **Core Expertise:** EPİAŞ day-ahead & intraday market operations (KGÜP / GİP / GÖP), Python/Django internal dashboards for workflow automation, and IoT field equipment integration (Modbus).
+**Energy Pool Turkey — Istanbul** · Engineering Intern (Apr–Jul 2026) → Junior Energy Trading Specialist (Jul–Oct 2026)
+* Daily scheduling, TPYS workflows and reporting for EPİAŞ day-ahead & intraday markets (GÖP / GİP / KGÜP)
+* Django + PostgreSQL platform that calculates schedule deviations, imbalance penalties and portfolio KPIs
+* Month-end settlement checks; OSOS meter data reconciled with IoT telemetry via REST APIs for TEİAŞ submissions
+* Modbus gateway, router and VPN configuration for demand-response field infrastructure
+
+---
+
+## 📊 Energy & Engineering Projects
+
+### 📈 Day-Ahead Electricity Demand Forecasting
+LightGBM model trained on **17 months of historical load data** to forecast next-day electricity demand.
+* **Key Tech:** Python, Pandas, NumPy, LightGBM
+
+### 💡 LED Retrofit Potential in a Megacity Context (Research)
+*"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"* — **accepted for oral presentation at Light Symposium 2026 (Copenhagen)**.
+* **Key Tech:** DIALux evo, TS EN 13201 road lighting standards
+
+### 🏭 Market Schedule & Imbalance Platform (internal, Energy Pool Turkey)
+Web platform that stores market schedules and automates imbalance and deviation calculations.
+* **Key Tech:** Django, PostgreSQL, REST APIs, HTML dashboards
 
 ---
 
@@ -50,18 +71,17 @@ A personal weekly planner and to-do list application I managed from the initial 
 
 ## 🛠️ Skills & Technologies
 
-* **Programming:** Python, SQL, C/C++
-* **Energy Markets:** EPİAŞ day-ahead & intraday operations (KGÜP / GİP / GÖP), market reporting
-* **Data & Engineering:** Data analysis, IoT systems, Modbus protocol
+* **Energy Markets:** EPİAŞ day-ahead & intraday operations (GÖP / GİP / KGÜP), TPYS, imbalance & settlement, OSOS metering, market reporting
+* **Programming & Data:** Python (Pandas, NumPy, LightGBM), SQL, PostgreSQL, C/C++
 * **Software & Web:** Django, Flask, REST APIs, Git/GitHub, HTML/CSS, JavaScript
-* **Engineering Tools:** AutoCAD, DIALux
+* **Power & Hardware:** IoT systems, Modbus RTU/TCP, routers/VPN, AutoCAD, DIALux evo, TS EN 13201
 * **Soft Skills:** Crisis Coordination, Problem Solving, Strong Communication, Leadership
 
 ---
 
 ## 📫 Get in Touch
 
-* **CV (PDF):** [Download My CV](https://github.com/bulentefetemur/cv/blob/main/Bulent_Efe_Temur_Resume.pdf)
+* **CVs (PDF):** [Energy Trading & Data Analytics CV](https://github.com/bulentefetemur/CVs/blob/main/Bulent_Efe_Temur_Energy_CV_v2.pdf) · [Power Systems & Lighting CV](https://github.com/bulentefetemur/CVs/blob/main/Bulent_Efe_Temur_Light_CV_v2.pdf) · [All CVs](https://github.com/bulentefetemur/CVs)
 * **LinkedIn:** [linkedin.com/in/bulentefetemur](https://www.linkedin.com/in/bulentefetemur/)
 * **Email:** bulentefetemur@gmail.com
 
@@ -70,16 +90,37 @@ A personal weekly planner and to-do list application I managed from the initial 
 
 # 👋 Merhaba, ben Bülent Efe Temür
 
-**İstanbul Teknik Üniversitesi (İTÜ) Elektrik Mühendisliği** mezunu ve Türkiye elektrik piyasalarında **Junior Enerji Ticareti Uzmanı** olarak görev yapan bir mühendisim. Enerji piyasası operasyonları, veri analitiği ve yazılım geliştirme alanlarını birbirine bağlıyorum.
+**İstanbul Teknik Üniversitesi (İTÜ) Elektrik Mühendisliği (2026)** mezunuyum; **elektrik piyasaları, güç sistemleri ve veri analitiğinin** kesiştiği alanda çalışıyorum. Son olarak **Energy Pool Türkiye'de Enerji Ticareti Uzman Yardımcısı** olarak EPİAŞ gün öncesi ve gün içi operasyonlarını yürüttüm ve manuel piyasa iş akışlarını ortadan kaldıran Python/Django araçları geliştirdim.
 
-**Algoritmik düşünme, temiz kod pratikleri** ve Python, Django, IoT sistemleri yardımıyla gerçek dünya otomasyon araçları geliştirme konusunda tutkuluyum. Enerji piyasaları, analitik ve yazılımın kesişim kümesinde kariyerimi ilerletiyorum.
+Dağınık enerji verisini güvenilir araçlara dönüştürmeyi seviyorum: tahmin modelleri, dahili kontrol panelleri ve otomatik raporlama akışları.
+
+🔎 **Açık olduğum pozisyonlar:** enerji ticareti, piyasa analitiği, enerji verisi ve elektrik mühendisliği (güç sistemleri, aydınlatma, bina elektrik tesisatı) alanlarında junior / yeni mezun rolleri.
 
 ---
 
-## ⚡ Mevcut Rol & Profesyonel Odak
+## ⚡ Deneyimden Öne Çıkanlar
 
-* **Rol:** Junior Energy Trading Specialist @ Energy Pool Turkey
-* **Temel Uzmanlık:** EPİAŞ gün öncesi ve gün içi piyasa operasyonları (KGÜP / GİP / GÖP), iş akışı otomasyonu için Python/Django dahili kontrol panelleri ve IoT saha ekipman entegrasyonu (Modbus).
+**Energy Pool Türkiye — İstanbul** · Stajyer Mühendis (Nis–Tem 2026) → Enerji Ticareti Uzman Yardımcısı (Tem–Eki 2026)
+* EPİAŞ gün öncesi ve gün içi piyasaları (GÖP / GİP / KGÜP) için günlük planlama, TPYS iş akışı ve raporlama
+* Program sapmalarını, dengesizlik cezalarını ve portföy KPI'larını hesaplayan Django + PostgreSQL platformu
+* Ay sonu uzlaşma kontrolleri; OSOS sayaç verisinin REST API'lerle IoT telemetrisiyle mutabakatı ve TEİAŞ bildirimleri
+* Talep tarafı katılımı altyapısı için Modbus gateway, router ve VPN yapılandırması
+
+---
+
+## 📊 Enerji & Mühendislik Projeleri
+
+### 📈 Gün Öncesi Elektrik Talep Tahmini
+**17 aylık tarihsel yük verisiyle** eğitilmiş, ertesi günün elektrik talebini tahmin eden LightGBM modeli.
+* **Teknolojiler:** Python, Pandas, NumPy, LightGBM
+
+### 💡 Megakentte LED Dönüşüm Potansiyeli (Araştırma)
+*"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"* — **Light Symposium 2026 (Kopenhag) sözlü sunum olarak kabul edildi**.
+* **Teknolojiler:** DIALux evo, TS EN 13201 yol aydınlatması standartları
+
+### 🏭 Piyasa Programı & Dengesizlik Platformu (dahili, Energy Pool Türkiye)
+Piyasa programlarını saklayan, dengesizlik ve sapma hesaplarını otomatikleştiren web platformu.
+* **Teknolojiler:** Django, PostgreSQL, REST API, HTML panolar
 
 ---
 
@@ -120,17 +161,16 @@ Fikirden yayınlama aşamasına kadar tamamını yönettiğim kişisel bir hafta
 
 ## 🛠️ Yetkinlikler & Teknolojiler
 
-* **Programlama Dilleri:** Python, SQL, C/C++
-* **Enerji Piyasaları:** EPİAŞ gün öncesi ve gün içi operasyonları (KGÜP / GİP / GÖP), piyasa raporlaması
-* **Veri ve Mühendislik:** Veri analizi, IoT sistemleri, Modbus protokolü
+* **Enerji Piyasaları:** EPİAŞ gün öncesi ve gün içi operasyonları (GÖP / GİP / KGÜP), TPYS, dengesizlik ve uzlaşma, OSOS sayaç verisi, piyasa raporlaması
+* **Programlama & Veri:** Python (Pandas, NumPy, LightGBM), SQL, PostgreSQL, C/C++
 * **Yazılım ve Web:** Django, Flask, REST API, Git/GitHub, HTML/CSS, JavaScript
-* **Mühendislik Araçları:** AutoCAD, DIALux
+* **Güç & Donanım:** IoT sistemleri, Modbus RTU/TCP, router/VPN, AutoCAD, DIALux evo, TS EN 13201
 * **Sosyal Beceriler:** Kriz Koordinasyonu, Problem Çözme, Güçlü İletişim, Liderlik
 
 ---
 
 ## 📫 İletişim
 
-* **CV (PDF):** [CV'mi İndir](https://github.com/bulentefetemur/cv/blob/main/Bulent_Efe_Temur_Resume.pdf)
+* **CV'ler (PDF):** [Enerji Ticareti & Veri Analitiği CV](https://github.com/bulentefetemur/CVs/blob/main/Bulent_Efe_Temur_Energy_CV_v2.pdf) · [Güç Sistemleri & Aydınlatma CV](https://github.com/bulentefetemur/CVs/blob/main/Bulent_Efe_Temur_Light_CV_v2.pdf) · [Tüm CV'ler](https://github.com/bulentefetemur/CVs)
 * **LinkedIn:** [linkedin.com/in/bulentefetemur](https://www.linkedin.com/in/bulentefetemur/)
 * **E-posta:** bulentefetemur@gmail.com
