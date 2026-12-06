@@ -69,7 +69,7 @@ LightGBM model trained on **17 months of historical load data** to forecast next
 Stores market schedules and automates schedule deviation, imbalance penalty and portfolio KPI calculations. · *Django, PostgreSQL, REST APIs*
 
 ### 💡 LED Retrofit Potential in a Megacity Context (Research)
-*"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"* — **accepted for oral presentation at Light Symposium 2026 (Copenhagen)**. · *DIALux evo, TS EN 13201*
+Co-authored paper *"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"* — **presented at LS2026, IEEE Sustainable Smart Lighting World Conference (Athens, December 2026)**. Baseline and LED-retrofit lighting modeled for 15 Istanbul road segments. · *DIALux evo, TS EN 13201*
 
 ### 🔌 Industrial Facility Electrical Distribution & Load Studies
 LV/MV distribution, cable sizing, short-circuit, voltage drop and protection coordination; single-line diagrams and panel schedules. · *AutoCAD*
@@ -132,7 +132,7 @@ LV/MV distribution, cable sizing, short-circuit, voltage drop and protection coo
 
 * **Gün öncesi elektrik talep tahmini:** 17 aylık yük verisiyle LightGBM modeli.
 * **Piyasa programı & dengesizlik platformu** (Energy Pool, dahili): Django, PostgreSQL.
-* **Megakentte LED dönüşüm potansiyeli:** Light Symposium 2026 (Kopenhag) sözlü sunum kabulü; DIALux evo, TS EN 13201.
+* **Megakentte LED dönüşüm potansiyeli:** ortak yazarı olduğum makale LS2026 IEEE Sustainable Smart Lighting World Conference'ta (Atina, Aralık 2026) sunuldu; DIALux evo, TS EN 13201.
 * **Endüstriyel tesis dağıtım ve yük çalışmaları:** AG/OG, kablo kesiti, kısa devre, gerilim düşümü, koruma koordinasyonu, AutoCAD.
 
 ## 🎓 Eğitim & Sertifikalar
