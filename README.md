@@ -69,7 +69,11 @@ LightGBM model trained on **17 months of historical load data** to forecast next
 Stores market schedules and automates schedule deviation, imbalance penalty and portfolio KPI calculations. · *Django, PostgreSQL, REST APIs*
 
 ### 💡 LED Retrofit Potential in a Megacity Context (Research)
-Co-authored paper *"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"* — **presented at LS2026, IEEE Sustainable Smart Lighting World Conference (Athens, December 2026)**. Baseline and LED-retrofit lighting modeled for 15 Istanbul road segments. · *DIALux evo, TS EN 13201*
+**B. E. Temür, L. Erdem Atılgan**, *"LED Retrofit Potential in a Megacity Context: Road Class, Geometry, and Performance Across 15 Istanbul Segments"*, **LS2026 IEEE Sustainable Smart Lighting World Conference, Athens, December 2026.**
+* Modeled 15 Istanbul road segments (lighting classes M1–M5) in DIALux evo and checked them against EN 13201 and the 2025 TEDAŞ LED luminaire specification
+* Direct LED substitution on existing poles met all photometric criteria in only **4 of 15** segments; geometry-optimized layouts complied in **all 15**
+* Optimized layouts cut annual energy use of the 15 modeled kilometers by **67.2% (1,172 MWh/yr, ~545 t CO₂/yr)**; techno-economic comparison of two corridors gave paybacks of **5.9 and 26.1 years**
+* **Key Tech:** DIALux evo, EN 13201
 
 ### 🔌 Industrial Facility Electrical Distribution & Load Studies
 LV/MV distribution, cable sizing, short-circuit, voltage drop and protection coordination; single-line diagrams and panel schedules. · *AutoCAD*
@@ -132,7 +136,7 @@ LV/MV distribution, cable sizing, short-circuit, voltage drop and protection coo
 
 * **Gün öncesi elektrik talep tahmini:** 17 aylık yük verisiyle LightGBM modeli.
 * **Piyasa programı & dengesizlik platformu** (Energy Pool, dahili): Django, PostgreSQL.
-* **Megakentte LED dönüşüm potansiyeli:** ortak yazarı olduğum makale LS2026 IEEE Sustainable Smart Lighting World Conference'ta (Atina, Aralık 2026) sunuldu; DIALux evo, TS EN 13201.
+* **Megakentte LED dönüşüm potansiyeli:** birinci yazarı olduğum makale (B. E. Temür, L. Erdem Atılgan) LS2026 IEEE Sustainable Smart Lighting World Conference'ta (Atina, Aralık 2026) sunuldu. 15 İstanbul yol kesiminde doğrudan LED değişimi EN 13201 kriterlerini yalnızca 4 kesimde sağlarken geometrisi optimize edilen yerleşimler 15 kesimin tamamında uyumlu oldu ve yıllık enerji tüketimini %67,2 (1.172 MWh/yıl) azalttı; DIALux evo.
 * **Endüstriyel tesis dağıtım ve yük çalışmaları:** AG/OG, kablo kesiti, kısa devre, gerilim düşümü, koruma koordinasyonu, AutoCAD.
 
 ## 🎓 Eğitim & Sertifikalar
